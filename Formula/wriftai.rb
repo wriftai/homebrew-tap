@@ -5,13 +5,13 @@
 class Wriftai < Formula
   desc "Command-line interface for WriftAI"
   homepage "https://github.com/wriftai/cli"
-  version "0.57.10"
+  version "0.57.11"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/wriftai/cli/releases/download/v0.57.10/wriftai_Darwin_x86_64.tar.gz"
-      sha256 "c1a14e89d8c08c725ac9af018bc45b2594fa6ac73240781572ccb8733550d8cf"
+      url "https://github.com/wriftai/cli/releases/download/v0.57.11/wriftai_Darwin_x86_64.tar.gz"
+      sha256 "cb4632479fae3636f2040574497d706937292261a613f7235db901b48f637c19"
 
       define_method(:install) do
         bin.install "wriftai"
@@ -23,8 +23,8 @@ class Wriftai < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/wriftai/cli/releases/download/v0.57.10/wriftai_Darwin_arm64.tar.gz"
-      sha256 "8207efcb93e1e777a1691690a0f5197118d1b7114b7fa68cb3230a780644d6b6"
+      url "https://github.com/wriftai/cli/releases/download/v0.57.11/wriftai_Darwin_arm64.tar.gz"
+      sha256 "1b9561187e815149cdf5171516b132de5fb3744671adb5b58c1682d695bb3237"
 
       define_method(:install) do
         bin.install "wriftai"
@@ -39,8 +39,8 @@ class Wriftai < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/wriftai/cli/releases/download/v0.57.10/wriftai_Linux_x86_64.tar.gz"
-      sha256 "77ea54486edb15fb8d987ae4aad5d282564c425f74b841fc864524386c6391b9"
+      url "https://github.com/wriftai/cli/releases/download/v0.57.11/wriftai_Linux_x86_64.tar.gz"
+      sha256 "c5de43896f91d210dcab8b8157b05e4e76e16116f43b7c917fc97c1c2adad75e"
       define_method(:install) do
         bin.install "wriftai"
 
@@ -51,8 +51,8 @@ class Wriftai < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/wriftai/cli/releases/download/v0.57.10/wriftai_Linux_arm64.tar.gz"
-      sha256 "a15bd781f85536cb481b2ef912508ba344de014c50516bdc2940c41293eed77c"
+      url "https://github.com/wriftai/cli/releases/download/v0.57.11/wriftai_Linux_arm64.tar.gz"
+      sha256 "6c2c5f065cd1ff0601f543b70987a0f210befcc720037f902f8227e8630d7b44"
       define_method(:install) do
         bin.install "wriftai"
 
